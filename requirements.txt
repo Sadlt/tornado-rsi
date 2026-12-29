@@ -1,0 +1,4 @@
+# CPU tests, feature-level fitting, evaluation and authorized sample replay.
+# audit_memory.py requires only Python 3.11+ and its standard library.
+numpy>=1.26.4,<3
+Pillow>=11.0,<13
